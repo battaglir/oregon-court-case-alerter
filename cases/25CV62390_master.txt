@@ -104,5 +104,8 @@ Order - Vacate
 Order
 Notice - Trial
 Notice
+Notice
+Motion
+Motion - Amend
 Hearing - Pre-Trial Conference
 Trial - Twelve Person Jury
