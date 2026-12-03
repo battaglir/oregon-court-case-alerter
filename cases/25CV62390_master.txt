@@ -1,5 +1,6 @@
 Amended Judgment - Limited Dismissal
 Judgment - Limited Dismissal
+Amended Judgment - Limited
 Judgment - Limited
 Complaint
 Service
@@ -107,5 +108,8 @@ Notice
 Notice
 Motion
 Motion - Amend
+Digitized Judgment Document
+Notice - Judgment Entry
+Hearing - Motion
 Hearing - Pre-Trial Conference
 Trial - Twelve Person Jury
