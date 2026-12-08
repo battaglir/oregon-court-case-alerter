@@ -110,6 +110,9 @@ Motion
 Motion - Amend
 Digitized Judgment Document
 Notice - Judgment Entry
+Response
+Exhibit
+Certificate - Compliance
 Hearing - Motion
 Hearing - Pre-Trial Conference
 Trial - Twelve Person Jury
